@@ -1,0 +1,7 @@
+interface:
+  display_name: "A股价值投资深研 (A-Share Value Invest)"
+  short_description: "A股五步排雷与分部估值框架、白话拆财报、去噪公告追踪与长周期周K复盘"
+  default_prompt: "请用 a-share-value-invest 框架帮我研究这只A股，先做第一步排雷和第二步生意模式拆解。"
+
+policy:
+  allow_implicit_invocation: true
